@@ -9,6 +9,7 @@
   <meta name="description" content="An interactive experience where you click/tap to play sounds and generate visual patterns.">
   <title>Tapit</title>
   <link rel="apple-touch-icon" href="icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link href="css/css.css" rel="stylesheet">
   <link charset="UTF-8" href="shared/sp/css/common.css" rel="stylesheet">
   <link charset="utf-8" href="css/mikutap.css" rel="stylesheet">
@@ -27,21 +28,21 @@
       <p class="atten">We're sorry<br>Your browser does not support the features required for this page.</p>
     </div>
     <div class="ok">
-      <p id="bt_start"><a href="">!Start!</a></p>
+      <p id="bt_start"><a href="">Start</a></p>
     </div>
-    <p id="bt_about"><a href="">*About*</a></p>
+    <p id="bt_about"><a href="">About</a></p>
     <div class="ok">
-      <p class="attention">※Please turn on your sound and enjoy.</p>
+      <p class="attention">Turn on your sound and enjoy.</p>
     </div>
     <div class="ok">
-      <p class="tit"><strong>Note! This is a re-hosted version. Original Site: <a href="https://aidn.jp/mikutap">https://aidn.jp/mikutap</a></strong></p>
+      <p class="tit"><strong>Made by <a href="https://github.com/mikey177013" target="_blank" rel="noopener">mikey177013</a></strong></p>
     </div>
   </div>
   <div id="scene_loading">
     <hr size="1" color="#fff"> </div>
   <div id="scene_main">
     <div class="set">
-      <p class="attention">Click &amp; Drag or Press Any Key!</p>
+      <p class="attention">Click &amp; Drag or Press Any Key</p>
       <p id="bt_feedback"><a href="">Feedback: ON</a></p>
       <p id="bt_backtrack"><a href="">Background Music: ON</a></p>
     </div>
@@ -49,14 +50,22 @@
   <div id="about_cover"></div>
   <div id="about">
     <div id="about_in">
-      <p class="close"><span id="bt_close">×</span></p>
-      <p class="con"> Sounds from <a href="https://ec.crypton.co.jp/pages/prod/vocaloid/mikuv4x" target="_blank">Phoenix</a> </p>
-      <p class="con"> Creator <a href="https://aidn.jp" target="_blank">mikey</a> (<a href="https://github.com/mikey177013" target="_blank">twitter</a>) </p>
-      <p class="link"> Inspired by <a href="http://patatap.com/" target="_blank">Patatap</a><br>(An amazing website!)</p>
+      <p class="close"><span id="bt_close" aria-label="Close">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </span></p>
+      <p class="con">Tap, click or press any key to create sounds and shapes.</p>
+      <p class="con">Created by <a href="https://github.com/mikey177013" target="_blank" rel="noopener">mikey177013</a></p>
+      <p class="link">Source on <a href="https://github.com/mikey177013" target="_blank" rel="noopener">GitHub</a></p>
     </div>
   </div>
-  <div id="bt_back">&lt; Back</div>
-  <div id="bt_fs">□ Fullscreen</div>
+  <div id="bt_back">
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:4px"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    Back
+  </div>
+  <div id="bt_fs">
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:4px"><path d="M8 3H5a2 2 0 0 0-2 2v3"></path><path d="M21 8V5a2 2 0 0 0-2-2h-3"></path><path d="M3 16v3a2 2 0 0 0 2 2h3"></path><path d="M16 21h3a2 2 0 0 0 2-2v-3"></path></svg>
+    Fullscreen
+  </div>
 </body>
 
 </html>
